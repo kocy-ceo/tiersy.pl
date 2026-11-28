@@ -1,5 +1,5 @@
 {
- "updated": 1795868490,
+ "updated": 1795888242,
  "modes": [
   {
    "key": "sword",
@@ -41,6 +41,36 @@
    "key": "creeper",
    "name": "Creeper",
    "emoji": "💥",
+   "group": "subtiers"
+  },
+  {
+   "key": "uhc",
+   "name": "UHC",
+   "emoji": "❤️",
+   "group": "subtiers"
+  },
+  {
+   "key": "npot",
+   "name": "NPOT",
+   "emoji": "🧴",
+   "group": "subtiers"
+  },
+  {
+   "key": "castplay",
+   "name": "CastPlay",
+   "emoji": "🎬",
+   "group": "subtiers"
+  },
+  {
+   "key": "ogv",
+   "name": "OGV",
+   "emoji": "🌿",
+   "group": "subtiers"
+  },
+  {
+   "key": "trident",
+   "name": "Trident",
+   "emoji": "🔱",
    "group": "subtiers"
   }
  ],
