@@ -1,5 +1,5 @@
 {
- "updated": 1795868370,
+ "updated": 1795868430,
  "modes": [
   {
    "key": "sword",
@@ -112,9 +112,26 @@
      "retired": false
     }
    }
+  },
+  {
+   "nick": "z9yx",
+   "region": "EU",
+   "modes": {
+    "speed": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
   }
  ],
  "recent": [
+  {
+   "nick": "z9yx",
+   "mode": "speed",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1795868411
+  },
   {
    "nick": "Intacta_",
    "mode": "speed",
