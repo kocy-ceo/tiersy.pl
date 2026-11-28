@@ -1,5 +1,5 @@
 {
- "updated": 1795817430,
+ "updated": 1795868370,
  "modes": [
   {
    "key": "sword",
@@ -58,6 +58,16 @@
  },
  "players": [
   {
+   "nick": "Intacta_",
+   "region": "EU",
+   "modes": {
+    "speed": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "krzak",
    "region": "EU",
    "modes": {
@@ -105,6 +115,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "Intacta_",
+   "mode": "speed",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1795868340
+  },
   {
    "nick": "Saf3zy",
    "mode": "sword",
