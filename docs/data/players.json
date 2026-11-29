@@ -1,5 +1,5 @@
 {
- "updated": 1795902355,
+ "updated": 1795963609,
  "modes": [
   {
    "key": "sword",
@@ -71,6 +71,12 @@
    "key": "trident",
    "name": "Trident",
    "emoji": "🔱",
+   "group": "subtiers"
+  },
+  {
+   "key": "cart",
+   "name": "Cart",
+   "emoji": "🛒",
    "group": "subtiers"
   }
  ],
