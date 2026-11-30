@@ -1,5 +1,5 @@
 {
- "updated": 1796043080,
+ "updated": 1796073440,
  "modes": [
   {
    "key": "sword",
@@ -104,6 +104,16 @@
    }
   },
   {
+   "nick": "dvqus",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "Intacta_",
    "region": "EU",
    "modes": {
@@ -183,6 +193,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "dvqus",
+   "mode": "sword",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796073400
+  },
   {
    "nick": "__rainman",
    "mode": "mace",
