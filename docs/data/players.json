@@ -1,5 +1,5 @@
 {
- "updated": 1796075160,
+ "updated": 1796075460,
  "modes": [
   {
    "key": "sword",
@@ -104,10 +104,14 @@
    }
   },
   {
-   "nick": "dvqus",
+   "nick": "Dvqus",
    "region": "EU",
    "modes": {
     "sword": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "castplay": {
      "tier": "LT3",
      "retired": false
     }
@@ -193,6 +197,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "Dvqus",
+   "mode": "castplay",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796075416
+  },
   {
    "nick": "dvqus",
    "mode": "sword",
