@@ -1,5 +1,5 @@
 {
- "updated": 1796075460,
+ "updated": 1796081340,
  "modes": [
   {
    "key": "sword",
@@ -146,6 +146,20 @@
    }
   },
   {
+   "nick": "MoggedByR3kt3",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "speed": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "Saf3zy",
    "region": "EU",
    "modes": {
@@ -197,6 +211,20 @@
   }
  ],
  "recent": [
+  {
+   "nick": "MoggedByR3kt3",
+   "mode": "speed",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796081321
+  },
+  {
+   "nick": "Moggedbyr3kt3",
+   "mode": "sword",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796081304
+  },
   {
    "nick": "Dvqus",
    "mode": "castplay",
