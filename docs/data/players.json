@@ -1,5 +1,5 @@
 {
- "updated": 1795968680,
+ "updated": 1796043080,
  "modes": [
   {
    "key": "sword",
@@ -94,6 +94,16 @@
  },
  "players": [
   {
+   "nick": "__rainman",
+   "region": "EU",
+   "modes": {
+    "mace": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "Intacta_",
    "region": "EU",
    "modes": {
@@ -173,6 +183,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "__rainman",
+   "mode": "mace",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796043079
+  },
   {
    "nick": "xomne",
    "mode": "sword",
