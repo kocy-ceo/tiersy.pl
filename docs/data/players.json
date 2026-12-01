@@ -1,5 +1,5 @@
 {
- "updated": 1796081400,
+ "updated": 1796134680,
  "modes": [
   {
    "key": "sword",
@@ -114,6 +114,10 @@
     "castplay": {
      "tier": "LT3",
      "retired": false
+    },
+    "npot": {
+     "tier": "LT3",
+     "retired": false
     }
    }
   },
@@ -215,6 +219,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "Dvqus",
+   "mode": "npot",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796134642
+  },
   {
    "nick": "MoggedByR3KT3",
    "mode": "ogv",
