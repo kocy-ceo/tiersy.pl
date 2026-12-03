@@ -1,5 +1,5 @@
 {
- "updated": 1796174029,
+ "updated": 1796341609,
  "modes": [
   {
    "key": "sword",
@@ -98,6 +98,16 @@
    "region": "EU",
    "modes": {
     "mace": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
+   "nick": "dd",
+   "region": "EU",
+   "modes": {
+    "cpvp": {
      "tier": "LT3",
      "retired": false
     }
@@ -223,6 +233,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "dd",
+   "mode": "cpvp",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796341602
+  },
   {
    "nick": "Intacta_",
    "mode": "npot",
