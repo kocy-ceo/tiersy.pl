@@ -1,5 +1,5 @@
 {
- "updated": 1796341609,
+ "updated": 1796341729,
  "modes": [
   {
    "key": "sword",
@@ -114,6 +114,16 @@
    }
   },
   {
+   "nick": "dd",
+   "region": "EU",
+   "modes": {
+    "cpvp": {
+     "tier": "HT3",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "Dvqus",
    "region": "EU",
    "modes": {
@@ -126,6 +136,16 @@
      "retired": false
     },
     "npot": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
+   "nick": "flixy",
+   "region": "EU",
+   "modes": {
+    "mace": {
      "tier": "LT3",
      "retired": false
     }
@@ -233,6 +253,20 @@
   }
  ],
  "recent": [
+  {
+   "nick": "flixy",
+   "mode": "mace",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796341727
+  },
+  {
+   "nick": "dd",
+   "mode": "cpvp",
+   "tier": "HT3",
+   "retired": false,
+   "ts": 1796341707
+  },
   {
    "nick": "dd",
    "mode": "cpvp",
