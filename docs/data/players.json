@@ -1,5 +1,5 @@
 {
- "updated": 1796341729,
+ "updated": 1796342149,
  "modes": [
   {
    "key": "sword",
@@ -174,7 +174,7 @@
      "retired": false
     },
     "sword": {
-     "tier": "LT3",
+     "tier": "HT3",
      "retired": false
     },
     "speed": {
@@ -184,11 +184,11 @@
    }
   },
   {
-   "nick": "MoggedByR3KT3",
+   "nick": "rekte",
    "region": "EU",
    "modes": {
     "sword": {
-     "tier": "LT3",
+     "tier": "HT3",
      "retired": false
     },
     "speed": {
@@ -253,6 +253,20 @@
   }
  ],
  "recent": [
+  {
+   "nick": "krzak",
+   "mode": "sword",
+   "tier": "HT3",
+   "retired": false,
+   "ts": 1796342122
+  },
+  {
+   "nick": "rekte",
+   "mode": "sword",
+   "tier": "HT3",
+   "retired": false,
+   "ts": 1796342101
+  },
   {
    "nick": "flixy",
    "mode": "mace",
