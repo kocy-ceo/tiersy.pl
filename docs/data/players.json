@@ -1,5 +1,5 @@
 {
- "updated": 1796393809,
+ "updated": 1796395356,
  "modes": [
   {
    "key": "sword",
@@ -77,6 +77,24 @@
    "key": "cart",
    "name": "Cart",
    "emoji": "🛒",
+   "group": "subtiers"
+  },
+  {
+   "key": "smp",
+   "name": "SMP",
+   "emoji": "🏡",
+   "group": "subtiers"
+  },
+  {
+   "key": "dsmp",
+   "name": "DSMP",
+   "emoji": "🎭",
+   "group": "subtiers"
+  },
+  {
+   "key": "diamondcpvp",
+   "name": "Diamond CPvP",
+   "emoji": "💠",
    "group": "subtiers"
   }
  ],
