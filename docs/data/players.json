@@ -1,5 +1,5 @@
 {
- "updated": 1796342449,
+ "updated": 1796393809,
  "modes": [
   {
    "key": "sword",
@@ -184,6 +184,16 @@
    }
   },
   {
+   "nick": "nsenty",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "rekte",
    "region": "EU",
    "modes": {
@@ -253,6 +263,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "nsenty",
+   "mode": "sword",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796393767
+  },
   {
    "nick": "krzak",
    "mode": "sword",
