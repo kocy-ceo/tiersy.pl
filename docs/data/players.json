@@ -1,5 +1,5 @@
 {
- "updated": 1796396203,
+ "updated": 1796436764,
  "modes": [
   {
    "key": "sword",
@@ -111,6 +111,16 @@
   "LT5": 1
  },
  "players": [
+  {
+   "nick": "5iedem",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
   {
    "nick": "__rainman",
    "region": "EU",
@@ -281,6 +291,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "5iedem",
+   "mode": "sword",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796436739
+  },
   {
    "nick": "nsenty",
    "mode": "sword",
