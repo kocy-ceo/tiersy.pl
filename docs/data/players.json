@@ -1,5 +1,5 @@
 {
- "updated": 1796436764,
+ "updated": 1796595703,
  "modes": [
   {
    "key": "sword",
@@ -126,6 +126,16 @@
    "region": "EU",
    "modes": {
     "mace": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
+   "nick": "Bombszejdi",
+   "region": "EU",
+   "modes": {
+    "sword": {
      "tier": "LT3",
      "retired": false
     }
@@ -291,6 +301,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "Bombszejdi",
+   "mode": "sword",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796595648
+  },
   {
    "nick": "5iedem",
    "mode": "sword",
