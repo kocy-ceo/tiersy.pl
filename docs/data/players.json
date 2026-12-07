@@ -1,5 +1,5 @@
 {
- "updated": 1796595703,
+ "updated": 1796675383,
  "modes": [
   {
    "key": "sword",
@@ -222,6 +222,16 @@
    }
   },
   {
+   "nick": "nori",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "nsenty",
    "region": "EU",
    "modes": {
@@ -301,6 +311,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "nori",
+   "mode": "sword",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796675347
+  },
   {
    "nick": "Bombszejdi",
    "mode": "sword",
