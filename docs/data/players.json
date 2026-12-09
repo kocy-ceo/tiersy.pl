@@ -1,5 +1,5 @@
 {
- "updated": 1796675383,
+ "updated": 1796841643,
  "modes": [
   {
    "key": "sword",
@@ -278,6 +278,16 @@
    }
   },
   {
+   "nick": "Sxkj",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "xomne",
    "region": "EU",
    "modes": {
@@ -311,6 +321,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "Sxkj",
+   "mode": "sword",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1796841602
+  },
   {
    "nick": "nori",
    "mode": "sword",
@@ -513,13 +530,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1795816932
-  },
-  {
-   "nick": "krzak",
-   "mode": "potpvp",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1795816921
   }
  ]
 }
