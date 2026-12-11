@@ -1,5 +1,5 @@
 {
- "updated": 1797027824,
+ "updated": 1797028064,
  "modes": [
   {
    "key": "sword",
@@ -122,7 +122,17 @@
    }
   },
   {
-   "nick": "::",
+   "nick": "__rainman",
+   "region": "EU",
+   "modes": {
+    "mace": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
+   "nick": "_qk5",
    "region": "EU",
    "modes": {
     "speed": {
@@ -138,16 +148,6 @@
      "retired": false
     },
     "ogv": {
-     "tier": "LT3",
-     "retired": false
-    }
-   }
-  },
-  {
-   "nick": "__rainman",
-   "region": "EU",
-   "modes": {
-    "mace": {
      "tier": "LT3",
      "retired": false
     }
