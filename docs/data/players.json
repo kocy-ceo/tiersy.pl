@@ -1,5 +1,5 @@
 {
- "updated": 1797028064,
+ "updated": 1797031244,
  "modes": [
   {
    "key": "sword",
@@ -148,6 +148,20 @@
      "retired": false
     },
     "ogv": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
+   "nick": "cf",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "potpvp": {
      "tier": "LT3",
      "retired": false
     }
@@ -304,16 +318,6 @@
    }
   },
   {
-   "nick": "ss",
-   "region": "EU",
-   "modes": {
-    "sword": {
-     "tier": "LT3",
-     "retired": false
-    }
-   }
-  },
-  {
    "nick": "Sxkj",
    "region": "EU",
    "modes": {
@@ -339,6 +343,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "cf",
+   "mode": "potpvp",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797031237
+  },
   {
    "nick": "::",
    "mode": "ogv",
@@ -541,13 +552,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1795817360
-  },
-  {
-   "nick": "xomne",
-   "mode": "potpvp",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1795817272
   }
  ]
 }
