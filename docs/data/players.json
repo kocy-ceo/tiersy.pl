@@ -1,5 +1,5 @@
 {
- "updated": 1796841643,
+ "updated": 1797024647,
  "modes": [
   {
    "key": "sword",
@@ -86,15 +86,15 @@
    "group": "subtiers"
   },
   {
-   "key": "dsmp",
-   "name": "DSMP",
-   "emoji": "🎭",
-   "group": "subtiers"
-  },
-  {
    "key": "diamondcpvp",
    "name": "Diamond CPvP",
    "emoji": "💠",
+   "group": "subtiers"
+  },
+  {
+   "key": "spearmace",
+   "name": "SpearMace",
+   "emoji": "🗡️",
    "group": "subtiers"
   }
  ],
