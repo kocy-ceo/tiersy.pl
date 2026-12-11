@@ -1,5 +1,5 @@
 {
- "updated": 1797025424,
+ "updated": 1797026444,
  "modes": [
   {
    "key": "sword",
@@ -126,16 +126,6 @@
    "region": "EU",
    "modes": {
     "mace": {
-     "tier": "LT3",
-     "retired": false
-    }
-   }
-  },
-  {
-   "nick": "Bombszejdi",
-   "region": "EU",
-   "modes": {
-    "sword": {
      "tier": "LT3",
      "retired": false
     }
@@ -284,6 +274,20 @@
     "sword": {
      "tier": "LT3",
      "retired": false
+    },
+    "speed": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
+   "nick": "ss",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "LT3",
+     "retired": false
     }
    }
   },
@@ -331,6 +335,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "ss",
+   "mode": "speed",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797026390
+  },
   {
    "nick": "ss",
    "mode": "sword",
@@ -533,13 +544,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1795817041
-  },
-  {
-   "nick": "krzak",
-   "mode": "speed",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1795816953
   }
  ]
 }
