@@ -1,5 +1,5 @@
 {
- "updated": 1797072729,
+ "updated": 1797078129,
  "modes": [
   {
    "key": "sword",
@@ -162,6 +162,10 @@
      "retired": false
     },
     "potpvp": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "speed": {
      "tier": "LT3",
      "retired": false
     }
@@ -361,6 +365,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "cf",
+   "mode": "speed",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797078106
+  },
   {
    "nick": "larpqzy",
    "mode": "speed",
@@ -563,13 +574,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1795868458
-  },
-  {
-   "nick": "z9yx",
-   "mode": "potpvp",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1795868446
   }
  ]
 }
