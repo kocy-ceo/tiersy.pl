@@ -1,5 +1,5 @@
 {
- "updated": 1797078129,
+ "updated": 1797080229,
  "modes": [
   {
    "key": "sword",
@@ -234,6 +234,24 @@
    }
   },
   {
+   "nick": "kapitan_pr4nc1e",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "LT4",
+     "retired": false
+    },
+    "npot": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "potpvp": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "krzak",
    "region": "EU",
    "modes": {
@@ -365,6 +383,27 @@
   }
  ],
  "recent": [
+  {
+   "nick": "kapitan_pr4nc1e",
+   "mode": "potpvp",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797080198
+  },
+  {
+   "nick": "kapitan_pr4nc1e",
+   "mode": "npot",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797080192
+  },
+  {
+   "nick": "kapitan_pr4nc1e",
+   "mode": "sword",
+   "tier": "LT4",
+   "retired": false,
+   "ts": 1797080177
+  },
   {
    "nick": "cf",
    "mode": "speed",
@@ -553,27 +592,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1796043079
-  },
-  {
-   "nick": "xomne",
-   "mode": "sword",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1795968221
-  },
-  {
-   "nick": "xomne",
-   "mode": "sword",
-   "tier": "HT1",
-   "retired": false,
-   "ts": 1795968196
-  },
-  {
-   "nick": "z9yx",
-   "mode": "sword",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1795868458
   }
  ]
 }
