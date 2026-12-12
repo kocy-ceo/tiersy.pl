@@ -1,5 +1,5 @@
 {
- "updated": 1797072549,
+ "updated": 1797072609,
  "modes": [
   {
    "key": "sword",
@@ -254,6 +254,14 @@
     "sword": {
      "tier": "LT3",
      "retired": false
+    },
+    "smp": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "ogv": {
+     "tier": "LT3",
+     "retired": false
     }
    }
   },
@@ -353,6 +361,20 @@
   }
  ],
  "recent": [
+  {
+   "nick": "larpqzy",
+   "mode": "ogv",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797072607
+  },
+  {
+   "nick": "larpqzy",
+   "mode": "smp",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797072562
+  },
   {
    "nick": "larpqzy",
    "mode": "sword",
@@ -548,20 +570,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1795868411
-  },
-  {
-   "nick": "Intacta_",
-   "mode": "speed",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1795868340
-  },
-  {
-   "nick": "Saf3zy",
-   "mode": "sword",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1795817373
   }
  ]
 }
