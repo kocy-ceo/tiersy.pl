@@ -1,5 +1,5 @@
 {
- "updated": 1797072669,
+ "updated": 1797072729,
  "modes": [
   {
    "key": "sword",
@@ -251,10 +251,6 @@
    "nick": "larpqzy",
    "region": "EU",
    "modes": {
-    "sword": {
-     "tier": "LT3",
-     "retired": false
-    },
     "smp": {
      "tier": "LT3",
      "retired": false
