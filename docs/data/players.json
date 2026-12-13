@@ -1,5 +1,5 @@
 {
- "updated": 1797186008,
+ "updated": 1797199388,
  "modes": [
   {
    "key": "sword",
@@ -384,6 +384,13 @@
  ],
  "recent": [
   {
+   "nick": "dd",
+   "mode": "cpvp",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797199387
+  },
+  {
    "nick": "kapitan_pr4nc1e",
    "mode": "potpvp",
    "tier": "LT3",
@@ -585,13 +592,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1796073400
-  },
-  {
-   "nick": "__rainman",
-   "mode": "mace",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796043079
   }
  ]
 }
