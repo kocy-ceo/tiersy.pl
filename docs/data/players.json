@@ -1,5 +1,5 @@
 {
- "updated": 1797264394,
+ "updated": 1797265054,
  "modes": [
   {
    "key": "sword",
@@ -389,6 +389,18 @@
    "modes": {
     "sword": {
      "tier": "LT3",
+     "retired": false
+    },
+    "speed": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "mace": {
+     "tier": "HT4",
+     "retired": false
+    },
+    "npot": {
+     "tier": "LT4",
      "retired": false
     }
    }
