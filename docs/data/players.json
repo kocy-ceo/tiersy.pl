@@ -1,5 +1,5 @@
 {
- "updated": 1797265054,
+ "updated": 1797266134,
  "modes": [
   {
    "key": "sword",
@@ -111,6 +111,24 @@
   "LT5": 1
  },
  "players": [
+  {
+   "nick": "1_jakup_1",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "HT3",
+     "retired": false
+    },
+    "speed": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "ogv": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
   {
    "nick": "5iedem",
    "region": "EU",
@@ -328,24 +346,6 @@
    "region": "EU",
    "modes": {
     "sword": {
-     "tier": "LT3",
-     "retired": false
-    }
-   }
-  },
-  {
-   "nick": "rekte",
-   "region": "EU",
-   "modes": {
-    "sword": {
-     "tier": "HT3",
-     "retired": false
-    },
-    "speed": {
-     "tier": "LT3",
-     "retired": false
-    },
-    "ogv": {
      "tier": "LT3",
      "retired": false
     }
