@@ -1,5 +1,5 @@
 {
- "updated": 1797199388,
+ "updated": 1797263888,
  "modes": [
   {
    "key": "sword",
@@ -149,6 +149,20 @@
     },
     "ogv": {
      "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
+   "nick": "ashonmytee",
+   "region": "EU",
+   "modes": {
+    "mace": {
+     "tier": "HT3",
+     "retired": false
+    },
+    "ogv": {
+     "tier": "HT3",
      "retired": false
     }
    }
@@ -384,6 +398,20 @@
  ],
  "recent": [
   {
+   "nick": "ashonmytee",
+   "mode": "ogv",
+   "tier": "HT3",
+   "retired": false,
+   "ts": 1797263880
+  },
+  {
+   "nick": "ashonmytee",
+   "mode": "mace",
+   "tier": "HT3",
+   "retired": false,
+   "ts": 1797263868
+  },
+  {
    "nick": "dd",
    "mode": "cpvp",
    "tier": "LT3",
@@ -578,20 +606,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1796081304
-  },
-  {
-   "nick": "Dvqus",
-   "mode": "castplay",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796075416
-  },
-  {
-   "nick": "dvqus",
-   "mode": "sword",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796073400
   }
  ]
 }
