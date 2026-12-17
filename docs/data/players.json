@@ -1,5 +1,5 @@
 {
- "updated": 1797371687,
+ "updated": 1797497267,
  "modes": [
   {
    "key": "sword",
@@ -111,6 +111,24 @@
   "LT5": 1
  },
  "players": [
+  {
+   "nick": "1_adus_1",
+   "region": "EU",
+   "modes": {
+    "potpvp": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "speed": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "sword": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
   {
    "nick": "1_jakup_1",
    "region": "EU",
@@ -345,24 +363,6 @@
    "nick": "nsenty",
    "region": "EU",
    "modes": {
-    "sword": {
-     "tier": "LT3",
-     "retired": false
-    }
-   }
-  },
-  {
-   "nick": "Saf3zy",
-   "region": "EU",
-   "modes": {
-    "potpvp": {
-     "tier": "LT3",
-     "retired": false
-    },
-    "speed": {
-     "tier": "LT3",
-     "retired": false
-    },
     "sword": {
      "tier": "LT3",
      "retired": false
