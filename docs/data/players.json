@@ -1,5 +1,5 @@
 {
- "updated": 1797709007,
+ "updated": 1797709247,
  "modes": [
   {
    "key": "sword",
@@ -280,6 +280,18 @@
     "npot": {
      "tier": "LT3",
      "retired": false
+    },
+    "mace": {
+     "tier": "HT4",
+     "retired": false
+    },
+    "smp": {
+     "tier": "HT5",
+     "retired": false
+    },
+    "cpvp": {
+     "tier": "LT4",
+     "retired": false
     }
    }
   },
@@ -443,6 +455,27 @@
   }
  ],
  "recent": [
+  {
+   "nick": "dzymbell",
+   "mode": "cpvp",
+   "tier": "LT4",
+   "retired": false,
+   "ts": 1797709246
+  },
+  {
+   "nick": "dzymbell",
+   "mode": "smp",
+   "tier": "HT5",
+   "retired": false,
+   "ts": 1797709231
+  },
+  {
+   "nick": "dzymbell",
+   "mode": "mace",
+   "tier": "HT4",
+   "retired": false,
+   "ts": 1797709199
+  },
   {
    "nick": "dzymbell",
    "mode": "npot",
@@ -631,27 +664,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1796393767
-  },
-  {
-   "nick": "krzak",
-   "mode": "sword",
-   "tier": "HT3",
-   "retired": false,
-   "ts": 1796342122
-  },
-  {
-   "nick": "rekte",
-   "mode": "sword",
-   "tier": "HT3",
-   "retired": false,
-   "ts": 1796342101
-  },
-  {
-   "nick": "flixy",
-   "mode": "mace",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796341727
   }
  ]
 }
