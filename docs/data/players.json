@@ -1,5 +1,5 @@
 {
- "updated": 1797627287,
+ "updated": 1797709007,
  "modes": [
   {
    "key": "sword",
@@ -262,6 +262,28 @@
    }
   },
   {
+   "nick": "dzymbell",
+   "region": "EU",
+   "modes": {
+    "axe": {
+     "tier": "HT5",
+     "retired": false
+    },
+    "uhc": {
+     "tier": "HT5",
+     "retired": false
+    },
+    "potpvp": {
+     "tier": "HT4",
+     "retired": false
+    },
+    "npot": {
+     "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "Flixyy",
    "region": "EU",
    "modes": {
@@ -421,6 +443,34 @@
   }
  ],
  "recent": [
+  {
+   "nick": "dzymbell",
+   "mode": "npot",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797708991
+  },
+  {
+   "nick": "dzymbell",
+   "mode": "potpvp",
+   "tier": "HT4",
+   "retired": false,
+   "ts": 1797708983
+  },
+  {
+   "nick": "dzymbell",
+   "mode": "uhc",
+   "tier": "HT5",
+   "retired": false,
+   "ts": 1797708976
+  },
+  {
+   "nick": "dzymbell",
+   "mode": "axe",
+   "tier": "HT5",
+   "retired": false,
+   "ts": 1797708964
+  },
   {
    "nick": "ashonmytee",
    "mode": "creeper",
@@ -602,34 +652,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1796341727
-  },
-  {
-   "nick": "dd",
-   "mode": "cpvp",
-   "tier": "HT3",
-   "retired": false,
-   "ts": 1796341707
-  },
-  {
-   "nick": "dd",
-   "mode": "cpvp",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796341602
-  },
-  {
-   "nick": "Intacta_",
-   "mode": "npot",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796134798
-  },
-  {
-   "nick": "Dvqus",
-   "mode": "npot",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796134642
   }
  ]
 }
