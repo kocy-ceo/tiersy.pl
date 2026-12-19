@@ -1,5 +1,5 @@
 {
- "updated": 1797709247,
+ "updated": 1797709367,
  "modes": [
   {
    "key": "sword",
@@ -356,6 +356,16 @@
    }
   },
   {
+   "nick": "kupka",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "LT4",
+     "retired": false
+    }
+   }
+  },
+  {
    "nick": "larpqzy",
    "region": "EU",
    "modes": {
@@ -455,6 +465,13 @@
   }
  ],
  "recent": [
+  {
+   "nick": "kupka",
+   "mode": "sword",
+   "tier": "LT4",
+   "retired": false,
+   "ts": 1797709356
+  },
   {
    "nick": "dzymbell",
    "mode": "cpvp",
@@ -657,13 +674,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1796436739
-  },
-  {
-   "nick": "nsenty",
-   "mode": "sword",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796393767
   }
  ]
 }
