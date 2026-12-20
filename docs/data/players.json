@@ -1,5 +1,5 @@
 {
- "updated": 1797709367,
+ "updated": 1797775727,
  "modes": [
   {
    "key": "sword",
@@ -444,7 +444,19 @@
      "retired": false
     },
     "npot": {
+     "tier": "HT4",
+     "retired": false
+    },
+    "potpvp": {
      "tier": "LT4",
+     "retired": false
+    },
+    "cpvp": {
+     "tier": "LT4",
+     "retired": false
+    },
+    "axe": {
+     "tier": "HT5",
      "retired": false
     }
    }
@@ -465,6 +477,34 @@
   }
  ],
  "recent": [
+  {
+   "nick": "Sxkj",
+   "mode": "axe",
+   "tier": "HT5",
+   "retired": false,
+   "ts": 1797775720
+  },
+  {
+   "nick": "Sxkj",
+   "mode": "cpvp",
+   "tier": "LT4",
+   "retired": false,
+   "ts": 1797775709
+  },
+  {
+   "nick": "Sxkj",
+   "mode": "potpvp",
+   "tier": "LT4",
+   "retired": false,
+   "ts": 1797775699
+  },
+  {
+   "nick": "Sxkj",
+   "mode": "npot",
+   "tier": "HT4",
+   "retired": false,
+   "ts": 1797775691
+  },
   {
    "nick": "kupka",
    "mode": "sword",
@@ -646,34 +686,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1797025387
-  },
-  {
-   "nick": "Sxkj",
-   "mode": "sword",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796841602
-  },
-  {
-   "nick": "nori",
-   "mode": "sword",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796675347
-  },
-  {
-   "nick": "Bombszejdi",
-   "mode": "sword",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796595648
-  },
-  {
-   "nick": "5iedem",
-   "mode": "sword",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1796436739
   }
  ]
 }
