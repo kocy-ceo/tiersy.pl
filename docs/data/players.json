@@ -1,5 +1,5 @@
 {
- "updated": 1797786827,
+ "updated": 1797786887,
  "modes": [
   {
    "key": "sword",
@@ -487,6 +487,13 @@
  "recent": [
   {
    "nick": "Sxkj",
+   "mode": "speed",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797786833
+  },
+  {
+   "nick": "Sxkj",
    "mode": "ogv",
    "tier": "LT3",
    "retired": false,
@@ -687,13 +694,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1797031237
-  },
-  {
-   "nick": "::",
-   "mode": "ogv",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1797027813
   }
  ]
 }
