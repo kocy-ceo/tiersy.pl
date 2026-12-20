@@ -1,5 +1,5 @@
 {
- "updated": 1797775727,
+ "updated": 1797786827,
  "modes": [
   {
    "key": "sword",
@@ -458,6 +458,14 @@
     "axe": {
      "tier": "HT5",
      "retired": false
+    },
+    "trident": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "ogv": {
+     "tier": "LT3",
+     "retired": false
     }
    }
   },
@@ -477,6 +485,20 @@
   }
  ],
  "recent": [
+  {
+   "nick": "Sxkj",
+   "mode": "ogv",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797786814
+  },
+  {
+   "nick": "Sxkj",
+   "mode": "trident",
+   "tier": "LT3",
+   "retired": false,
+   "ts": 1797786799
+  },
   {
    "nick": "Sxkj",
    "mode": "axe",
@@ -672,20 +694,6 @@
    "tier": "LT3",
    "retired": false,
    "ts": 1797027813
-  },
-  {
-   "nick": "ss",
-   "mode": "speed",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1797026390
-  },
-  {
-   "nick": "ss",
-   "mode": "sword",
-   "tier": "LT3",
-   "retired": false,
-   "ts": 1797025387
   }
  ]
 }
