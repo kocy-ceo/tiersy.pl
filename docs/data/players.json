@@ -1,5 +1,5 @@
 {
- "updated": 1797787607,
+ "updated": 1797870827,
  "modes": [
   {
    "key": "sword",
@@ -315,6 +315,16 @@
     },
     "npot": {
      "tier": "LT3",
+     "retired": false
+    }
+   }
+  },
+  {
+   "nick": "k0cy",
+   "region": "EU",
+   "modes": {
+    "sword": {
+     "tier": "HT3",
      "retired": false
     }
    }
