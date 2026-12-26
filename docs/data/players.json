@@ -1,5 +1,5 @@
 {
- "updated": 1797961240,
+ "updated": 1798321360,
  "modes": [
   {
    "key": "sword",
@@ -310,10 +310,14 @@
    "region": "EU",
    "modes": {
     "speed": {
-     "tier": "LT3",
+     "tier": "LT2",
      "retired": false
     },
     "npot": {
+     "tier": "LT3",
+     "retired": false
+    },
+    "potpvp": {
      "tier": "LT3",
      "retired": false
     }
